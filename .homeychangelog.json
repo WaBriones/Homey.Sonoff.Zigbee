@@ -109,5 +109,8 @@
   },
   "1.14.1": {
     "en": "Rebuilt from source: ZBM5-1C/2C/3C-120 wall switches plus the S60ZBTPF wall plug with power measurement"
+  },
+  "1.14.2": {
+    "en": "Maintenance release: same ZBM5 wall switch and S60ZBTPF plug drivers as 1.14.1"
   }
 }
